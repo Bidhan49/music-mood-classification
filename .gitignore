@@ -1,0 +1,6 @@
+dataset/
+archive.zip
+*.npy
+*.keras
+.ipynb_checkpoints/
+spectrograms/

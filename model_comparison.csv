@@ -1,0 +1,6 @@
+Model,Accuracy,Macro F1
+Decision Tree,0.475,0.477
+Naive Bayes,0.506,0.486
+CNN (scratch),0.43,0.433
+CNN + Augmentation,0.528,0.502
+MobileNetV2 (transfer),0.524,0.534
